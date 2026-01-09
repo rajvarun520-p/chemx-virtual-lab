@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap');
+
+body, .App {
+  font-family: 'Crimson Text', 'Times New Roman', serif !important;
+}
+
+h1 {
+  font-family: 'EB Garamond', 'Garamond', serif !important;
+}
+
+label {
+  font-family: 'EB Garamond', serif !important;
+}
+
+input, select {
+  font-family: 'Courier Prime', monospace !important;
+}
+
+button {
+  font-family: 'Playfair Display', 'Garamond', serif !important;
+}
+
+.pH-display {
+  font-family: 'Playfair Display', serif !important;
+}
